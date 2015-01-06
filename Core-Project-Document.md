@@ -23,18 +23,18 @@ To accomplish this goal, the teddy bear has a variety of weapons in its arsenal,
 
 1. Computer Graphics 
 * 3D models
-** 3D animated models of the teddy (player model) ★★
-*** Assigned to: Esmeralda
-*** The model and animations are created using Blender.
-** 3D models of the house including furniture (game environment)★★
-*** Assigned to: Abdullah
-*** The house and furniture are made using SketchUp. 
-**3D models of the nightmares (enemies) ★★
-*** Esmeralda
-*** The model and animations are created using Blender. 
-** 3D model of the placeable blocks ★
-*** Assigned to: Jeroen
-*** These blocks can be placed by the player to create obstacles
++ 3D animated models of the teddy (player model) ★★
+- Assigned to: Esmeralda
+- The model and animations are created using Blender.
++ 3D models of the house including furniture (game environment)★★
+- Assigned to: Abdullah
+- The house and furniture are made using SketchUp. 
++ 3D models of the nightmares (enemies) ★★
+- Esmeralda
+- The model and animations are created using Blender. 
++ 3D model of the placeable blocks ★
+- Assigned to: Jeroen
+- These blocks can be placed by the player to create obstacles
 against the enemies.
 * Textures
  Creation of textures for the house and furniture ★
