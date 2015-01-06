@@ -21,7 +21,7 @@ To accomplish this goal, the teddy bear has a variety of weapons in its arsenal,
 
 **Key Components**
 
-1. Computer Graphics 
+**Computer Graphics**
 * 3D models
 + 3D animated models of the teddy (player model) ★★
 - Assigned to: Esmeralda
